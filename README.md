@@ -39,7 +39,6 @@
             <div class="item"><strong>2021 - 2024</strong>: SMP Negeri 2 Sanden</div>
             <div class="item"><strong>2024 - 2027</strong>: SMK Negeri 1 Sanden</div>
         </div>
-
         <div class="section">
             <h2>PENGALAMAN KERJA</h2>
             <div class="item"><strong>2021 - Sekarang</strong>: Pelajar<br>
