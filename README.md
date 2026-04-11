@@ -48,9 +48,10 @@
             <h2>KEAHLIAN</h2>
             <ul>
                 <li>Microsoft Office: Word, Excel, PowerPoint</li>
-                <li>Desain: Canva, </li>
+                <li>Desain: Canva </li>
                 <li>Programming: HTML, CSS, Php dan MySQL</li>
             </ul>
         </div>
     </div>
-
+  </body>
+  </html>
